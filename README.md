@@ -1,41 +1,51 @@
 
-# OpenStreetMap and PostGIS Spatial Analysis
+# OSM and PostGIS Spatial Analysis
 
 **Student:** Letao Li  
-**Course:** GIST 604B - Open Source GIS  
-**Module:** Module 5 - OSM & PostGIS  
+**Course:** GIST 604B  
+**Module:** Assignment 5 – OSM and PostGIS  
 **University of Arizona**
 
 ## Project Description
 
-This project explores the use of OpenStreetMap (OSM) data for spatial analysis using PostgreSQL and PostGIS. The project includes spatial queries, geographic data processing, and an analysis of urban features in Washington, D.C.
+This project explores the use of OpenStreetMap (OSM) data for spatial analysis using PostgreSQL and PostGIS. It includes spatial SQL exercises for Arizona and an additional spatial analysis project for Washington, D.C.
 
 ## Tools and Technologies
 
-- OpenStreetMap (OSM)
 - PostgreSQL
 - PostGIS
-- SQL
+- OpenStreetMap (OSM)
 - Python
 - Jupyter Notebook
 - Docker
 - GitHub Codespaces
+- Visual Studio Code
 
 ## What I Did
 
 - Downloaded and prepared OpenStreetMap spatial data.
-- Worked with spatial data in a PostgreSQL and PostGIS database.
-- Applied SQL queries to explore geographic features and spatial relationships.
-- Conducted spatial analysis using OpenStreetMap data for Washington, D.C.
-- Presented spatial analysis results using Jupyter notebooks.
+- Imported spatial data into a PostGIS database.
+- Used SQL queries to explore geographic features.
+- Analyzed the spatial distribution of restaurants, parks, and transportation infrastructure in Arizona.
+- Conducted additional spatial analysis for Washington, D.C.
+- Visualized and interpreted spatial analysis results using Jupyter Notebook.
 
-## How to View / Run
+## Project Files and Results
 
-1. Open this repository using GitHub Codespaces.
-2. Set up the PostGIS database using the provided Docker configuration.
-3. Open the `setup_osm_postgis.ipynb` notebook to prepare the spatial data.
-4. Open the `osm_postgis_queries.ipynb` notebook to explore the spatial analysis workflows and results.
-5. Refer to the `sql/` directory for additional SQL queries.
+### Arizona Spatial Analysis
+
+- [OSM and PostGIS Queries](notebooks/osm_postgis_queries.ipynb)
+- [Arizona SQL Scripts](sql/arizona/)
+
+### Washington, D.C. Spatial Analysis
+
+- [Washington, D.C. Analysis and Results](notebooks/osm_postgis_washington_dc.ipynb)
+- [Washington, D.C. SQL Scripts](sql/washington_dc/)
+
+### Database Setup
+
+- [OSM and PostGIS Setup Notebook](notebooks/setup_osm_postgis.ipynb)
+- [Python Setup Script](src/setup_osm_postgis.py)
 
 ## Repository Structure
 
@@ -45,14 +55,11 @@ This project explores the use of OpenStreetMap (OSM) data for spatial analysis u
     │   └── devcontainer.json
     ├── notebooks/
     │   ├── setup_osm_postgis.ipynb
-    │   └── osm_postgis_queries.ipynb
+    │   ├── osm_postgis_queries.ipynb
+    │   └── osm_postgis_washington_dc.ipynb
     ├── sql/
-    │   └── arizona/
-    │       ├── 01_osm_restaurant_distribution.sql
-    │       ├── 02_osm_park_area_by_county.sql
-    │       ├── 03_osm_restaurants_near_streets.sql
-    │       ├── 04_osm_railway_density_by_county.sql
-    │       └── 05_osm_county_amenity_synthesis.sql
+    │   ├── arizona/
+    │   └── washington_dc/
     ├── src/
     │   └── setup_osm_postgis.py
     ├── .gitignore
@@ -61,9 +68,26 @@ This project explores the use of OpenStreetMap (OSM) data for spatial analysis u
     ├── uv.lock
     └── README.md
 
+## How to View / Run
+
+1. Open this repository in GitHub Codespaces.
+2. Set up the PostgreSQL and PostGIS database using the provided Docker configuration.
+3. Follow the instructions in `setup_osm_postgis.ipynb` to prepare the spatial data.
+4. Explore and execute the SQL scripts in the `sql/` directory.
+5. Open `osm_postgis_queries.ipynb` to view the Arizona spatial analysis.
+6. Open `osm_postgis_washington_dc.ipynb` to view the Washington, D.C. spatial analysis and results.
+
+## Skills Demonstrated
+
+- OpenStreetMap data processing
+- Spatial database management
+- SQL and PostGIS spatial queries
+- Spatial relationships and joins
+- Geographic data visualization
+- Urban spatial analysis
+
 ## Notes
 
-- Notebooks are for exploration and learning.
-- sql/arizona folder contains sql scripts discussed in the lectures.
 - Data is downloaded and prepared inside the Codespace environment and is not stored in this repository.
 - The database runs in a separate PostGIS container using Docker.
+- The original course repository provides the instructional materials and development environment.
